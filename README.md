@@ -1,2 +1,8 @@
-# JoyfeGame
-Juego JoyfeGame. Proyecto de Blockchain
+# JoyfeGame 🎮
+Proyecto de WEB3 basado en cambiar ETH por JOY para poder comprar items.
+## Contratos
+| Contrato | Qué hace | Estado |
+|---|---|---|
+| JoyfeToken | Moneda del juego (ERC-20, símbolo JOY) | ✅ Programado |
+| JoyfeWhitelist | Direcciones permitidas y baneadas | 🚧 En curso |
+| JoyfeGame | Registro, swap, tienda y retirada de ETH | ⏳ Pendiente |
